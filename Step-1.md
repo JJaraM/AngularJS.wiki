@@ -1,5 +1,3 @@
-# Section A
-
 In this section we will learn:
 
 - What's is a module
