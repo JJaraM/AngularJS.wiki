@@ -1,2 +1,2 @@
-- Create a validation to check if the email and password is not empty. And if there is not error display a message in the service.
-- If there is an error return the message and print it in the view.
+- Create a validation to check if the email and password is not empty. And if there is an error display the message in the view.
+- If the previous validation is fine display a success message in the service.
