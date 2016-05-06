@@ -1,7 +1,7 @@
 ```html
 <!--index.html-->
-<input id="user" type="text" class="form-control" name="user" value="" placeholder="User" ng-model="login.user.email">
-<input id="password" type="password" class="form-control" name="password" ng-model="login.user.email">
+<input id="user" type="text" class="form-control" name="user" value="" placeholder="User" ng-model="user.email">
+<input id="password" type="password" class="form-control" name="password" ng-model="user.email">
 <button type="submit" ng-click="signIn()" class="btn btn-primary pull-right"><i class="glyphicon glyphicon-log-in"></i>Sign In</button>
 ```
 
